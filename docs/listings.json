@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Taildragger Ads in Arizona",
- "updated": "2026-12-03T15:57:50+00:00",
+ "updated": "2026-12-04T21:31:33+00:00",
  "count": 4,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "",
@@ -9,8 +9,18 @@
  "search_links": [],
  "listings": [
   {
+   "title": "1946 Cessna 120",
+   "url": "https://www.barnstormers.com/classified-2081791-1946-CESSNA-120.html",
+   "price": "$37,000",
+   "price_value": 37000,
+   "location": "Prescott, AZ",
+   "date_posted": "December 4, 2026",
+   "date": "2026-12-04",
+   "site": "Barnstormers.com"
+  },
+  {
    "title": "Van's RV-4",
-   "url": "https://www.barnstormers.com/classified-2086342-RV4-Project-Complete.html",
+   "url": "https://www.barnstormers.com/classified-2086342-Deposit-taken-RV4-Project.html",
    "price": "$35,000",
    "price_value": 35000,
    "location": "Gilbert, AZ",
@@ -21,8 +31,8 @@
   {
    "title": "Cessna 120",
    "url": "https://www.barnstormers.com/classified-2085828-BEAUTIFUL-CESSNA-120---CLEAN.html",
-   "price": "$47,500",
-   "price_value": 47500,
+   "price": "$42,500",
+   "price_value": 42500,
    "location": "Carefree, AZ",
    "date_posted": "November 25, 2026",
    "date": "2026-11-25",
@@ -36,16 +46,6 @@
    "location": "Aguila, AZ",
    "date_posted": "November 22, 2026",
    "date": "2026-11-22",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1946 Cessna 120",
-   "url": "https://www.barnstormers.com/classified-2081791-1946-CESSNA-120.html",
-   "price": "$37,000",
-   "price_value": 37000,
-   "location": "Prescott, AZ",
-   "date_posted": "November 3, 2026",
-   "date": "2026-11-03",
    "site": "Barnstormers.com"
   }
  ]
